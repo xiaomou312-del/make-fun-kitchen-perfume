@@ -1,0 +1,5 @@
+import os
+os.makedirs("/output", exist_ok=True)
+text = "Kitchen Black Opium-inspired perfume, 30g beginner batch. Weigh: 24g perfumer's alcohol (or 190-proof vodka), 2g vanilla extract, 1g strong brewed coffee concentrate, 1g jasmine fragrance oil, 0.6g orange blossom water, 0.5g pear juice concentrate, 0.4g pink peppercorns (lightly crushed), 0.3g patchouli essential oil, 0.2g cedarwood essential oil. Steps: 1) Add peppercorns, coffee, vanilla, patchouli and cedar to a clean glass bottle. 2) Pour in alcohol, swirl 30 seconds. 3) Add jasmine, orange blossom and pear, swirl again. 4) Seal, label with date, store cool and dark. Maceration: shake gently daily for 14 days, then rest undisturbed 7 more days to cure. Strain through a coffee filter into a spray bottle. Patch test: spray once on inner elbow, wait 24 hours; stop if redness or itching. Keep away from flames, children and eyes; do not ingest or use on broken skin."
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(text)
